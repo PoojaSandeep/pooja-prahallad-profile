@@ -2,37 +2,35 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Sai Ravi Kumar Rayapudi | Senior Data Science Specialist Portfolio",
+  title: "Pooja Prahallad | Senior SQA Analyst Portfolio",
   description:
-    "Interactive portfolio of Sai Ravi Kumar Rayapudi — Senior Technical Specialist in Data Science at Otis Elevator Co. with 20+ years of experience across IoT, Big Data, SaaS analytics, and enterprise engineering.",
+    "Interactive portfolio of Pooja Prahallad — Senior SQA Analyst with 9+ years of experience across Banking, Insurance, and Telecom, specializing in API and functional testing.",
   keywords: [
-    "Sai Ravi Kumar Rayapudi",
-    "Data Scientist",
-    "Senior Technical Specialist",
-    "Otis Elevator",
-    "Machine Learning",
-    "Big Data",
-    "IoT Analytics",
-    "Python",
-    "Hadoop",
-    "Spark",
-    "Hyderabad",
-    "Data Science Portfolio",
+    "Pooja Prahallad",
+    "SQA Analyst",
+    "Senior QA Engineer",
+    "Banking QA",
+    "API Testing",
+    "Postman",
+    "Selenium",
+    "Charlotte NC",
+    "Software Quality Assurance",
   ],
-  authors: [{ name: "Sai Ravi Kumar Rayapudi" }],
+  authors: [{ name: "Pooja Prahallad" }],
   openGraph: {
-    title: "Sai Ravi Kumar Rayapudi | Data Science Portfolio",
+    title: "Pooja Prahallad | SQA Portfolio",
     description:
-      "20+ years transforming raw data into intelligent systems across IoT, SaaS, Big Data, and enterprise platforms.",
+      "9+ years of SQA excellence specializing in API validation, automation, and SQL data integrity.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sai Ravi Kumar Rayapudi | Data Science Portfolio",
+    title: "Pooja Prahallad | SQA Portfolio",
     description:
-      "20+ years transforming raw data into intelligent systems across IoT, SaaS, Big Data, and enterprise platforms.",
+      "9+ years of SQA excellence specializing in API validation, automation, and SQL data integrity.",
   },
 };
+
 
 export default function RootLayout({
   children,

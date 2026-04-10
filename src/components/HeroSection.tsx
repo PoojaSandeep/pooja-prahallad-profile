@@ -6,12 +6,13 @@ import { MapPin, Linkedin, ChevronDown } from "lucide-react";
 import { personalInfo, stats } from "@/data/resume-data";
 
 const roles = [
-  "Data Scientist",
-  "ML Engineer",
-  "Big Data Architect",
-  "IoT Analytics Leader",
-  "Technical Specialist",
+  "Senior SQA Analyst",
+  "API Testing Expert",
+  "Automation Architect",
+  "Manual Testing Pro",
+  "Risk Analyst",
 ];
+
 
 export default function HeroSection() {
   const [roleIndex, setRoleIndex] = useState(0);

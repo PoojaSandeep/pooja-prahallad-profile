@@ -12,8 +12,8 @@ export default function Footer() {
             Let&apos;s <span className="text-gradient">Connect</span>
           </h2>
           <p className="text-gray-400 max-w-lg mx-auto">
-            Interested in data science, IoT analytics, or Big Data solutions?
-            I&apos;d love to connect and discuss how data can drive your business forward.
+            Looking for a meticulous SQA expert for your next financial or enterprise project?
+            I&apos;d love to connect and discuss how I can ensure your product&apos;s quality.
           </p>
         </div>
 
@@ -44,8 +44,9 @@ export default function Footer() {
 
         <div className="text-center">
           <div className="font-mono text-2xl font-bold text-gradient mb-4">
-            SRK.
+            PP.
           </div>
+
           <p className="text-xs text-gray-600">
             &copy; {new Date().getFullYear()} {personalInfo.name}. Built with Neural AI.
           </p>

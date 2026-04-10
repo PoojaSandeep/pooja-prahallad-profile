@@ -29,18 +29,18 @@ export default function AboutSection() {
           <div className="grid md:grid-cols-2 gap-12 mt-12">
             <div>
               <h3 className="text-3xl font-bold text-white mb-6">
-                Transforming Data Into
-                <span className="text-gradient"> Intelligent Systems</span>
+                Ensuring Quality Across
+                <span className="text-gradient"> Enterprise Ecosystems</span>
               </h3>
               <p className="text-gray-400 leading-relaxed mb-6">
                 {personalInfo.summary}
               </p>
               <div className="grid grid-cols-2 gap-4">
                 {[
-                  { icon: Brain, label: "Data Science", desc: "ML & Predictive Modeling" },
-                  { icon: Database, label: "Big Data", desc: "Hadoop & Spark Ecosystem" },
-                  { icon: Cpu, label: "IoT Analytics", desc: "Real-time Sensor Streams" },
-                  { icon: Briefcase, label: "20+ Years", desc: "Enterprise Experience" },
+                  { icon: Brain, label: "Banking & Risk", desc: "Expert Domain Knowledge" },
+                  { icon: Database, label: "API & Data", desc: "Complex Backend Validation" },
+                  { icon: Cpu, label: "Automation", desc: "Karate & Selenium Frameworks" },
+                  { icon: Briefcase, label: "9+ Years", desc: "SDLC & STLC Mastery" },
                 ].map((item, i) => (
                   <motion.div
                     key={item.label}
@@ -56,6 +56,7 @@ export default function AboutSection() {
                 ))}
               </div>
             </div>
+
 
             <div>
               <h4 className="text-lg font-semibold text-white mb-4">Industry Domains</h4>

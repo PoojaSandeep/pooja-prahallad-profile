@@ -1,8 +1,29 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-neural-bg: #020617;
+  --color-neural-surface: #0f172a;
+  --color-neural-card: #1e293b;
+  --color-neural-border: #334155;
+  --color-neural-cyan: #06b6d4;
+  --color-neural-purple: #6366f1;
+  --color-neural-pink: #ec4899;
+  --color-neural-green: #10b981;
+  --color-neural-amber: #f59e0b;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-glow: glow 2s ease-in-out infinite alternate;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+  @keyframes glow {
+    0% { box-shadow: 0 0 5px rgba(6, 182, 212, 0.2); }
+    100% { box-shadow: 0 0 20px rgba(6, 182, 212, 0.4); }
+  }
+}
 
 * {
   margin: 0;
@@ -15,43 +36,43 @@ html {
 }
 
 body {
-  background: #022c22;
+  background-color: var(--color-neural-bg);
   color: #e2e8f0;
   font-family: "Inter", system-ui, sans-serif;
   overflow-x: hidden;
 }
 
-@layer utilities {
-  .text-gradient {
-    @apply bg-clip-text text-transparent;
-    background-image: linear-gradient(135deg, #4ade80, #2dd4bf, #a78bfa);
-  }
+@utility text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  background-image: linear-gradient(135deg, var(--color-neural-cyan), var(--color-neural-purple), var(--color-neural-pink));
+}
 
-  .glass {
-    background: rgba(6, 95, 70, 0.4);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(4, 120, 87, 0.3);
-  }
+@utility glass {
+  background-color: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(51, 65, 85, 0.3);
+}
 
-  .glass-card {
-    background: rgba(6, 95, 70, 0.25);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(4, 120, 87, 0.2);
-  }
+@utility glass-card {
+  background-color: rgba(15, 23, 42, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(51, 65, 85, 0.2);
+}
 
-  .glow-cyan {
-    box-shadow: 0 0 20px rgba(45, 212, 191, 0.3), 0 0 40px rgba(45, 212, 191, 0.1);
-  }
+@utility glow-cyan {
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.3), 0 0 40px rgba(6, 182, 212, 0.1);
+}
 
-  .glow-purple {
-    box-shadow: 0 0 20px rgba(167, 139, 250, 0.3), 0 0 40px rgba(167, 139, 250, 0.1);
-  }
+@utility glow-purple {
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.3), 0 0 40px rgba(99, 102, 241, 0.1);
+}
 
-  .glow-green {
-    box-shadow: 0 0 20px rgba(74, 222, 128, 0.3), 0 0 40px rgba(74, 222, 128, 0.1);
-  }
+@utility glow-green {
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.3), 0 0 40px rgba(16, 185, 129, 0.1);
 }
 
 ::-webkit-scrollbar {
@@ -59,19 +80,19 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #022c22;
+  background-color: var(--color-neural-bg);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #047857;
+  background-color: var(--color-neural-card);
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #2dd4bf;
+  background-color: var(--color-neural-cyan);
 }
 
 ::selection {
-  background: rgba(45, 212, 191, 0.3);
+  background-color: rgba(6, 182, 212, 0.3);
   color: #ffffff;
 }

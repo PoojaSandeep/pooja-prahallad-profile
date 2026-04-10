@@ -10,16 +10,17 @@ const config: Config = {
     extend: {
       colors: {
         neural: {
-          bg: "#022c22",
-          surface: "#064e3b",
-          card: "#065f46",
-          border: "#047857",
-          cyan: "#2dd4bf",
-          purple: "#a78bfa",
-          pink: "#fb7185",
-          green: "#4ade80",
-          amber: "#facc15",
+          bg: "#020617",
+          surface: "#0f172a",
+          card: "#1e293b",
+          border: "#334155",
+          cyan: "#06b6d4",
+          purple: "#6366f1",
+          pink: "#ec4899",
+          green: "#10b981",
+          amber: "#f59e0b",
         },
+
       },
       fontFamily: {
         sans: ["Inter", "system-ui", "sans-serif"],
